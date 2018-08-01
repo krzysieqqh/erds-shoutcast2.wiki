@@ -1,0 +1,1 @@
+Do not copy and rename author in the script
