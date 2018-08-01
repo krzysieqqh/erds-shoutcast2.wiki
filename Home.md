@@ -1,1 +1,1 @@
-Welcome to the erds-shoutcast2 wiki!
+Wiki Script ERDS
